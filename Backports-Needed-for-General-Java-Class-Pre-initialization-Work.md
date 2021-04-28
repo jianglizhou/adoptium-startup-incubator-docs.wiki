@@ -5,6 +5,7 @@ Bugs below in italic are not essential, but good to have (to avoid merge conflic
 * [JDK-8213713](https://bugs.openjdk.java.net/browse/JDK-8213713): Minor issues during MetaspaceShared::initialize_runtime_shared_and_meta_spaces. The issue appears to cause runtime overhead in some cases.
 * [JDK-8210875](https://bugs.openjdk.java.net/browse/JDK-8210875): Refactor CompactHashtable
 * [JDK-8210388](https://bugs.openjdk.java.net/browse/JDK-8210388): Use hash table to store archived subgraph_info records.
+* [JDK-8209971](https://bugs.openjdk.java.net/browse/JDK-8209971): TestOptionsWithRanges.java crashes in CDS mode with G1UpdateBufferSize=1.
 * [DK-8213587](https://bugs.openjdk.java.net/browse/JDK-8213587): Speed up CDS dump time by using resizable hashtables.
 * [JDK-8206009](https://bugs.openjdk.java.net/browse/JDK-8206009): Move CDS java heap object archiving code to heapShared.hpp and heapShared.cpp.
 * [JDK-8214756](https://bugs.openjdk.java.net/browse/JDK-8214756): SA should ignore archived java heap objects that are not in use.
