@@ -1,4 +1,6 @@
-Following is a list of CDS related backports needed for JDK 11 to lay out a more solid foundation for the general Java class pre-initialization work. Majority of the needed backports have been done for OpenJDK 11 by the OpenJDK community already. Bugs in italic are not essential, but good to have (to avoid conflicts) as the [prototype](http://cr.openjdk.java.net/~jiangli/Leyden/general_class_pre_initialization_core_mechanism/general_class_pre_init_patch_1) was implemented on a codebase with all those included.
+Following is a list of CDS related backports needed for JDK 11 to lay out a more solid foundation for the general Java class pre-initialization work. Majority of the needed backports (CDS and heap archiving related) have already been landed in OpenJDK 11, thanks to the contributions by OpenJDK community. Those backports are not listed here.
+
+Bugs below in italic are not essential, but good to have (to avoid conflicts) as the [prototype](http://cr.openjdk.java.net/~jiangli/Leyden/general_class_pre_initialization_core_mechanism/general_class_pre_init_patch_1) was implemented on a codebase with all those included.
 
 * [JDK-8213713](https://bugs.openjdk.java.net/browse/JDK-8213713): Minor issues during MetaspaceShared::initialize_runtime_shared_and_meta_spaces. The issue appears to cause runtime overhead in some cases.
 * [DK-8213587](https://bugs.openjdk.java.net/browse/JDK-8213587): Speed up CDS dump time by using resizable hashtables.
