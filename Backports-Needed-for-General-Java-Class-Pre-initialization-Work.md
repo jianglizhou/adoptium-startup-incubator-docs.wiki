@@ -6,8 +6,9 @@ Bugs below in italic are not essential, but good to have (to avoid merge conflic
 * [JDK-8210875](https://bugs.openjdk.java.net/browse/JDK-8210875): Refactor CompactHashtable
 * [JDK-8210388](https://bugs.openjdk.java.net/browse/JDK-8210388): Use hash table to store archived subgraph_info records.
 * [JDK-8209971](https://bugs.openjdk.java.net/browse/JDK-8209971): TestOptionsWithRanges.java crashes in CDS mode with G1UpdateBufferSize=1.
-* [DK-8213587](https://bugs.openjdk.java.net/browse/JDK-8213587): Speed up CDS dump time by using resizable hashtables.
+* _[JDK-8210864](https://bugs.openjdk.java.net/browse/JDK-8210864): Reduce the use of metaspaceShared.hpp_
 * [JDK-8206009](https://bugs.openjdk.java.net/browse/JDK-8206009): Move CDS java heap object archiving code to heapShared.hpp and heapShared.cpp.
+* [DK-8213587](https://bugs.openjdk.java.net/browse/JDK-8213587): Speed up CDS dump time by using resizable hashtables.
 * [JDK-8214756](https://bugs.openjdk.java.net/browse/JDK-8214756): SA should ignore archived java heap objects that are not in use.
 * _[JDK-8218751](https://bugs.openjdk.java.net/browse/JDK-8218751): Do not store original classfiles inside the CDS archive._
 * _[JDK-8221621](https://bugs.openjdk.java.net/browse/JDK-8221621): FindTests.gmk cannot handle "=" in TEST.groups comments._
