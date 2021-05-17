@@ -3,7 +3,6 @@ Following is a list of CDS related backports needed for JDK 11 to lay out a more
 Bugs below in italic are not essential, but good to have (to avoid merge conflicts). The initial [prototype](http://cr.openjdk.java.net/~jiangli/Leyden/general_class_pre_initialization_core_mechanism/general_class_pre_init_patch_1) and additional changes & enhancements (to be open sourced) have been implemented on a codebase with all those included.
 
 * [JDK-8213713](https://bugs.openjdk.java.net/browse/JDK-8213713): Minor issues during MetaspaceShared::initialize_runtime_shared_and_meta_spaces. The issue appears to cause runtime overhead in some cases.
-* JDK-8205534 and JDK-8206309: Remove SymbolTable dependency from serviceability agent. Dependency for JDK-8210875.
 * [JDK-8210875](https://bugs.openjdk.java.net/browse/JDK-8210875): Refactor CompactHashtable
 * [JDK-8210388](https://bugs.openjdk.java.net/browse/JDK-8210388): Use hash table to store archived subgraph_info records.
 * [JDK-8209971](https://bugs.openjdk.java.net/browse/JDK-8209971): TestOptionsWithRanges.java crashes in CDS mode with G1UpdateBufferSize=1.
